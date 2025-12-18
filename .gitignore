@@ -1,0 +1,61 @@
+# =========================
+# Node.js
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# =========================
+# Next.js
+# =========================
+.next/
+out/
+dist/
+*.tsbuildinfo
+
+# =========================
+# Environment files
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Editor / IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Cache & build tools
+# =========================
+.cache/
+coverage/
+logs/
+
+# =========================
+# Localization (optional)
+# =========================
+public/locales/
+
+# =========================
+# Certificates & secrets
+# =========================
+*.pem
+*.p12
+*.key
+*.crt
+*.p7b
+*.der
+*.jks
+
+# ==================
